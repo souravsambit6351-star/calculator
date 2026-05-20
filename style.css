@@ -1,0 +1,70 @@
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator{
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,255,0,0.5);
+}
+
+#display{
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: right;
+    padding: 15px;
+    font-size: 28px;
+    background: #000;
+    color: yellow;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 15px;
+}
+
+button{
+    height: 70px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: yellow;
+    color: black;
+    transform: scale(1.05);
+}
+
+button:last-child{
+    grid-column: span 2;
+    background: yellow;
+    color: black;
+    font-weight: bold;
+}
